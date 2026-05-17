@@ -1,0 +1,21 @@
+installation:
+  version: 6.6.0
+  installDate: 2026-05-16T14:37:16.129Z
+  lastUpdated: 2026-05-16T14:37:16.129Z
+modules:
+  - name: core
+    version: 6.6.0
+    installDate: 2026-05-16T14:37:16.109Z
+    lastUpdated: 2026-05-16T14:37:16.129Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+  - name: bmm
+    version: 6.6.0
+    installDate: 2026-05-16T14:37:16.094Z
+    lastUpdated: 2026-05-16T14:37:16.129Z
+    source: built-in
+    npmPackage: null
+    repoUrl: null
+ides:
+  - qoder
